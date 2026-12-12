@@ -1,99 +1,178 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Bio-Data | Abhishek D</title>
+
     <link rel="stylesheet" href="style.css">
+
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 </head>
+
 <body>
+
+    <!-- Header -->
     <header>
         <nav class="navbar">
+
             <div class="logo">Abhishek D</div>
+
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="resume.html">Resume</a></li>
-                <li><a href="biodata.html" class="active">Bio-Data</a></li>
-                <li><button id="theme-toggle" class="btn-small">Dark Mode</button></li>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="resume.html">Resume</a>
+                </li>
+
+                <li>
+                    <a href="biodata.html" class="active">Bio-Data</a>
+                </li>
+
+                <li>
+                    <button id="theme-toggle" class="btn-small">
+                        Dark Mode
+                    </button>
+                </li>
             </ul>
+
         </nav>
     </header>
 
+    <!-- Main Content -->
     <main class="container document-sheet">
+
+        <!-- Bio-Data Header -->
         <div class="doc-header">
             <h1>Personal Bio-Data</h1>
-            <button id="print-btn" class="btn-primary no-print">Print Bio-Data</button>
+
+            <button id="print-btn" class="btn-primary no-print">
+                Print Bio-Data
+            </button>
         </div>
 
+        <!-- Personal Details -->
         <section class="doc-section">
+
             <h2>Personal Details</h2>
+
             <table class="biodata-table">
+
                 <tr>
                     <th>Full Name</th>
                     <td>Abhishek D</td>
                 </tr>
+
                 <tr>
                     <th>Date of Birth</th>
-                    <td>06 october 2006</td>
+                    <td>06 October 2006</td>
                 </tr>
+
                 <tr>
                     <th>Gender</th>
                     <td>Male</td>
                 </tr>
+
                 <tr>
                     <th>Father's Name</th>
                     <td>Daranappa</td>
                 </tr>
+
                 <tr>
                     <th>Mother's Name</th>
                     <td>Siddamma</td>
                 </tr>
+
                 <tr>
                     <th>Nationality</th>
                     <td>Indian</td>
                 </tr>
+
                 <tr>
                     <th>Marital Status</th>
                     <td>Unmarried</td>
                 </tr>
+
                 <tr>
                     <th>Languages Known</th>
                     <td>English, Kannada</td>
                 </tr>
+
                 <tr>
                     <th>Hobbies & Interests</th>
-                    <td>Open-source coding, Chess, Reading tech blogs,</td>
+                    <td>
+                        Coding, Chess, Reading Technology Blogs
+                    </td>
                 </tr>
+
                 <tr>
                     <th>Permanent Address</th>
-                    <td> hosadurga, chitradurga, Karnataka - 577527</td>
+                    <td>
+                        Hosadurga, Chitradurga,
+                        Karnataka - 577527
+                    </td>
                 </tr>
+
             </table>
+
         </section>
 
+        <!-- Declaration -->
         <section class="doc-section declaration">
+
             <h2>Declaration</h2>
+
             <p>
-                I hereby declare that all the information furnished above is true and accurate to the best of my knowledge and belief.
+                I hereby declare that all the information furnished
+                above is true and accurate to the best of my
+                knowledge and belief.
             </p>
+
             <div class="signature-row">
+
                 <div>
-                    <p><strong>Place:</strong> Bengaluru</p>
-                    <p><strong>Date:</strong> <span id="current-date"></span></p>
+                    <p>
+                        <strong>Place:</strong> Bengaluru
+                    </p>
+
+                    <p>
+                        <strong>Date:</strong>
+                        <span id="current-date"></span>
+                    </p>
                 </div>
+
                 <div class="signature-box">
-                    <p><em>(Abhishek D)</em></p>
-                    <p><strong>Signature</strong></p>
+                    <p>
+                        <em>(Abhishek D)</em>
+                    </p>
+
+                    <p>
+                        <strong>Signature</strong>
+                    </p>
                 </div>
+
             </div>
+
         </section>
+
     </main>
 
+    <!-- Footer -->
     <footer class="no-print">
-        <p>&copy; <span id="year"></span> Abhishek D. All Rights Reserved.</p>
+        <p>
+            &copy; <span id="year"></span> Abhishek D.
+            All Rights Reserved.
+        </p>
     </footer>
 
+    <!-- JavaScript -->
     <script src="script.js"></script>
+
 </body>
 </html>
+```
