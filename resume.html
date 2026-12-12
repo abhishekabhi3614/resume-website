@@ -1,44 +1,81 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Resume | Abhishek D</title>
+
     <link rel="stylesheet" href="style.css">
+
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 </head>
+
 <body>
+
+    <!-- Header -->
     <header>
         <nav class="navbar">
             <div class="logo">Abhishek D</div>
+
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="resume.html" class="active">Resume</a></li>
                 <li><a href="biodata.html">Bio-Data</a></li>
-                <li><button id="theme-toggle" class="btn-small">Dark Mode</button></li>
+                <li>
+                    <button id="theme-toggle" class="btn-small">
+                        Dark Mode
+                    </button>
+                </li>
             </ul>
         </nav>
     </header>
 
+    <!-- Resume Content -->
     <main class="container document-sheet">
+
+        <!-- Personal Details -->
         <div class="doc-header">
             <div>
                 <h1>Abhishek D</h1>
-                <p>Bengaluru, Karnataka | aarav.sharma@example.com | +91 98765 43210</p>
+
+                <p>
+                    Hosadurga, Chitradurga, Karnataka |
+                    abhishekabhi@gmail.com |
+                    +91 6364792132
+                </p>
+
+                <p>
+                    Pre-Final Year Student |
+                    Computer Science and Engineering
+                </p>
             </div>
-            <button id="print-btn" class="btn-primary no-print">Print / Save PDF</button>
+
+            <button id="print-btn" class="btn-primary no-print">
+                Print / Save PDF
+            </button>
         </div>
 
+        <!-- Career Objective -->
         <section class="doc-section">
             <h2>Career Objective</h2>
+
             <p>
-                Detail-oriented Computer Science graduate seeking a Software Developer role to build 
-                scalable web applications and contribute to modern cloud-based architectures.
+                Motivated and enthusiastic Pre-Final Year Computer Science
+                Engineering student seeking opportunities to enhance my
+                technical skills and gain practical experience in software
+                development. Passionate about programming, problem-solving,
+                and emerging technologies. Eager to apply my knowledge to
+                real-world projects and contribute to the growth of an
+                organization.
             </p>
         </section>
 
+        <!-- Academic Qualifications -->
         <section class="doc-section">
             <h2>Academic Qualifications</h2>
+
             <table class="data-table">
                 <thead>
                     <tr>
@@ -48,58 +85,95 @@
                         <th>Percentage / CGPA</th>
                     </tr>
                 </thead>
+
                 <tbody>
                     <tr>
-                        <td>B.E. in Computer Science</td>
-                        <td>Visvesvaraya Technological University (VTU)</td>
-                        <td>2024</td>
-                        <td>8.75 CGPA</td>
+                        <td>B.E. in Computer Science and Engineering</td>
+                        <td>SEA College of Engineering (VTU)</td>
+                        <td>2024 - 2028</td>
+                        <td>Pursuing</td>
                     </tr>
+
                     <tr>
-                        <td>Class XII (Senior Secondary)</td>
-                        <td>CBSE Board</td>
+                        <td>Class XII (PUC)</td>
+                        <td>MDRS PUC Govt PU College, Hosadurga</td>
+                        <td>2022</td>
+                        <td>85.66%</td>
+                    </tr>
+
+                    <tr>
+                        <td>Class X (SSLC)</td>
+                        <td>State Board</td>
                         <td>2020</td>
-                        <td>91.4%</td>
-                    </tr>
-                    <tr>
-                        <td>Class X (Secondary)</td>
-                        <td>CBSE Board</td>
-                        <td>2018</td>
-                        <td>93.0%</td>
+                        <td>92.48%</td>
                     </tr>
                 </tbody>
             </table>
         </section>
 
+        <!-- Technical Skills -->
         <section class="doc-section">
             <h2>Technical Skills</h2>
+
             <div class="skills-grid">
+                <span class="skill-badge">C Programming</span>
+                <span class="skill-badge">Python</span>
+                <span class="skill-badge">Data Structures & Algorithms</span>
                 <span class="skill-badge">HTML5 & CSS3</span>
-                <span class="skill-badge">JavaScript & jQuery</span>
-                <span class="skill-badge">Python & Django</span>
-                <span class="skill-badge">MySQL & MongoDB</span>
-                <span class="skill-badge">Git & GitHub</span>
-                <span class="skill-badge">Cloud Deployment</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">SQL & Database Basics</span>
+                <span class="skill-badge">Web Development</span>
+                <span class="skill-badge">Problem Solving</span>
             </div>
         </section>
 
+        <!-- Projects -->
         <section class="doc-section">
             <h2>Projects</h2>
+
             <article class="project-item">
-                <h3>1. Cloud-Based Task Tracker</h3>
-                <p>Developed a responsive web application using HTML, CSS, jQuery, and REST APIs to manage daily workflows and team deadlines.</p>
+                <h3>
+                    1. MindGuard - AI-Based Student Mental Health
+                    Support System
+                </h3>
+
+                <p>
+                    Developed a student mental health support platform
+                    designed to provide emotional assistance, AI-based
+                    support, risk identification, and counselor
+                    intervention. The system includes student,
+                    counselor, and admin workflows to support student
+                    well-being and manage mental health alerts.
+                </p>
             </article>
+
             <article class="project-item">
-                <h3>2. E-Commerce Product Catalog</h3>
-                <p>Built a dynamic product filtering and cart system with local storage persistence and responsive grid layouts.</p>
+                <h3>
+                    2. Student Attendance and Academic Management System
+                </h3>
+
+                <p>
+                    Developed a web-based application using Python,
+                    Flask, and SQLite to manage student information,
+                    attendance records, academic marks, and student
+                    performance reports efficiently.
+                </p>
             </article>
         </section>
+
     </main>
 
+    <!-- Footer -->
     <footer class="no-print">
-        <p>&copy; <span id="year"></span> Aarav Sharma. All Rights Reserved.</p>
+        <p>
+            &copy; <span id="year"></span> Abhishek D.
+            All Rights Reserved.
+        </p>
     </footer>
 
+    <!-- JavaScript -->
     <script src="script.js"></script>
+
 </body>
 </html>
+```
