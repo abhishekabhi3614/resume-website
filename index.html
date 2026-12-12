@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Aarav Sharma</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html">Bio-Data</a></li>
+                <li><button id="theme-toggle" class="btn-small">Dark Mode</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container hero-section">
+        <div class="profile-card">
+            <div class="avatar-placeholder">AS</div>
+            <h1>Aarav Sharma</h1>
+            <p class="subtitle">Full-Stack Web Developer & Software Engineer</p>
+            <p class="intro-text">
+                Welcome to my personal web portal. Explore my professional qualifications, 
+                technical projects, and personal bio-data using the navigation links below.
+            </p>
+            <div class="cta-group">
+                <a href="resume.html" class="btn-primary">View Resume</a>
+                <a href="biodata.html" class="btn-secondary">View Bio-Data</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Aarav Sharma. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
